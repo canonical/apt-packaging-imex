@@ -2,7 +2,7 @@ nvidia-imex-580 (580.196.11-0ubuntu0.26.04.1) resolute; urgency=medium
 
   * New upstream version 580.196.11 (LP: #2191478)
 
- -- Jacob Martin <jacob.martin@canonical.com>  Wed, 09 Dec 2026 11:26:02 -0600
+ -- Jacob Martin <jacob.martin@canonical.com>  Wed, 09 Dec 2026 17:09:42 -0600
 
 nvidia-imex-580 (580.196.07-0ubuntu0.26.04.1) resolute; urgency=medium
 
